@@ -1,0 +1,45 @@
+body{
+    background-color: #eddeed;
+}
+
+.tabform{
+    list-style: none;
+    background-color: black;
+    margin:0;
+    padding:0;
+    display:flex;
+}
+
+.tabform li{
+    flex-grow:1;
+    color:white;
+    padding:10px;
+    cursor:pointer;
+    text-transform: uppercase;
+    text-align:center;
+}
+
+.tabform li.active{
+    background-color:orange;
+}
+
+.tab-content{
+    padding:10px;
+    border:1px solid black;
+    border-top:none;
+    display:none;
+    animation:fadeIn .7s ease;
+}
+
+.tab-content.active{
+    display:block;
+}
+
+@keyframes fadeIn{
+    0%{
+        opacity:0;
+    }
+    100%{
+        opacity:1;
+    }
+}
